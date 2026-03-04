@@ -1,0 +1,12 @@
+opencollection: 1.0.0
+info:
+  name: "WS-8"
+  type: workspace
+
+collections:
+  - name: "addasad"
+    path: "collections/addasad"
+
+specs:
+
+docs: ''
