@@ -6,6 +6,8 @@ info:
 collections:
   - name: "addasad"
     path: "collections/addasad"
+  - name: "Collection 1"
+    path: "../../untitled folder 19/workspace-example/collections/addasad"
 
 specs:
 
